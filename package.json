@@ -1,0 +1,20 @@
+{
+  "name": "bank-manager",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bank card application intake and review backend",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "db:migrate": "node src/db/migrate.js",
+    "db:rollback": "node src/db/rollback.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "express": "^5.1.0"
+  }
+}
